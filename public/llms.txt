@@ -1,0 +1,27 @@
+# VectorVic Tech
+> High-Performance Web Development, Mobile Apps & Local SEO Studio founded by Victor Osita.
+
+## What We Do
+VectorVic Tech builds ultra-fast (95–100 Google PageSpeed) websites, Local SEO systems, and custom web and mobile apps for service businesses (HVAC, plumbing, electrical, cleaning, healthcare, real estate, and startups) across the USA, UK, Canada, Cayman Islands, and worldwide.
+
+## Services & Pricing (USD)
+- **Express Launch ($550):** 1-page high-converting React landing page, 95–100 PageSpeed, click-to-call & WhatsApp booking, basic Local SEO (5–7 days).
+- **Growth Business ($850):** Up to 5 pages, optional bilingual toggle (e.g., English + Spanish), Local SEO Schema markup, lead/booking forms, 30 days support (10–14 days).
+- **Custom Platform / CMS ($2,600):** Up to 12 pages, admin dashboard/CMS, database, user auth, Stripe/PayPal/Paystack payments.
+- **Web & Mobile App Suite ($4,800+):** Custom web app + iOS & Android mobile app, cloud backend, API integrations.
+- **Optional Monthly Plans:** Care & Hosting ($49/mo) | SEO & Growth Retainer ($150/mo).
+
+## Selected Live Work
+- Apex Electrical Services (Manchester, UK): https://apexelectricalmanchester.vercel.app
+- EcoSolar Bristol (UK): https://ecosolarbristol.vercel.app
+- Cumbria Bathrooms & Heating (Carlisle, UK): https://cumbriabathrooms.vercel.app
+- Highland & Co. Property (Birmingham, UK): https://highlandpropertybirmingham.vercel.app
+- Harley Wellness Clinic (Montreal, Canada): https://harleywellnessquebec.vercel.app
+- The Rustic Bean Cafe & Bakery (Gozo): https://rusticbeancafebakerygozo.vercel.app
+
+## Contact
+- Website: https://vectorvictech.vercel.app/
+- Email: victoregbe2018@gmail.com
+- WhatsApp: +234 908 134 1624
+- LinkedIn: https://www.linkedin.com/in/victor-osita-egbe
+- GitHub: https://github.com/vectorvic11
