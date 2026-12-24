@@ -1,27 +1,23 @@
 # VectorVic Tech
-> High-Performance Web Development, Mobile Apps & Local SEO Studio founded by Victor Osita.
 
-## What We Do
-VectorVic Tech builds ultra-fast (95–100 Google PageSpeed) websites, Local SEO systems, and custom web and mobile apps for service businesses (HVAC, plumbing, electrical, cleaning, healthcare, real estate, and startups) across the USA, UK, Canada, Cayman Islands, and worldwide.
+> High-performance web development, mobile apps, and Local SEO studio founded by Victor Osita for service businesses across the USA, UK, Canada, Cayman Islands, and worldwide.
 
-## Services & Pricing (USD)
-- **Express Launch ($550):** 1-page high-converting React landing page, 95–100 PageSpeed, click-to-call & WhatsApp booking, basic Local SEO (5–7 days).
-- **Growth Business ($850):** Up to 5 pages, optional bilingual toggle (e.g., English + Spanish), Local SEO Schema markup, lead/booking forms, 30 days support (10–14 days).
-- **Custom Platform / CMS ($2,600):** Up to 12 pages, admin dashboard/CMS, database, user auth, Stripe/PayPal/Paystack payments.
-- **Web & Mobile App Suite ($4,800+):** Custom web app + iOS & Android mobile app, cloud backend, API integrations.
-- **Optional Monthly Plans:** Care & Hosting ($49/mo) | SEO & Growth Retainer ($150/mo).
+VectorVic Tech engineers 95–100 Google PageSpeed websites, Local SEO Schema systems, and custom platforms. Packages start at $550 (Express Launch Landing Page), $850 (Growth Business 5-Page Website with Local SEO), $2,600 (Custom Platform & CMS), and $4,800+ (Web & Mobile App Suite), with optional Care & Hosting ($49/mo) or SEO & Growth Retainer ($150/mo).
+
+## Studio & Services
+- [VectorVic Tech Homepage](https://vectorvictech.vercel.app/): Studio overview, 95+ PageSpeed engineering, and service capabilities
+- [Packages & Pricing](https://vectorvictech.vercel.app/#pricing): Fixed-scope USD plans ($550, $850, $2,600, and $4,800+)
+- [About VectorVic Tech](https://vectorvictech.vercel.app/#about): Founded by Victor Osita, focused on solving the invisible website problem
+- [Contact & Inquiries](https://vectorvictech.vercel.app/#contact): Email and WhatsApp contact to start a project or request a free preview
 
 ## Selected Live Work
-- Apex Electrical Services (Manchester, UK): https://apexelectricalmanchester.vercel.app
-- EcoSolar Bristol (UK): https://ecosolarbristol.vercel.app
-- Cumbria Bathrooms & Heating (Carlisle, UK): https://cumbriabathrooms.vercel.app
-- Highland & Co. Property (Birmingham, UK): https://highlandpropertybirmingham.vercel.app
-- Harley Wellness Clinic (Montreal, Canada): https://harleywellnessquebec.vercel.app
-- The Rustic Bean Cafe & Bakery (Gozo): https://rusticbeancafebakerygozo.vercel.app
+- [Apex Electrical Services (Manchester, UK)](https://apexelectricalmanchester.vercel.app): 24/7 emergency electrician landing page with 100/100 PageSpeed and Local SEO Schema
+- [EcoSolar Bristol (UK)](https://ecosolarbristol.vercel.app): Clean energy platform with solar ROI calculator and 98/100 PageSpeed
+- [Cumbria Bathrooms & Heating (Carlisle, UK)](https://cumbriabathrooms.vercel.app): Showroom and trade merchant platform with 3D design booking
+- [Highland & Co. Property (Birmingham, UK)](https://highlandpropertybirmingham.vercel.app): Real estate lettings platform with rental yield calculator
+- [Harley Wellness Clinic (Montreal, Canada)](https://harleywellnessquebec.vercel.app): Healthcare clinic platform with interactive treatment finder
+- [The Rustic Bean Cafe & Bakery (Gozo)](https://rusticbeancafebakerygozo.vercel.app): Hospitality website with digital menu and table booking
 
-## Contact
-- Website: https://vectorvictech.vercel.app/
-- Email: victoregbe2018@gmail.com
-- WhatsApp: +234 908 134 1624
-- LinkedIn: https://www.linkedin.com/in/victor-osita-egbe
-- GitHub: https://github.com/vectorvic11
+## Official Profiles
+- [LinkedIn — Victor Osita](https://www.linkedin.com/in/victor-osita-egbe): Founder profile and professional background
+- [GitHub — VectorVic](https://github.com/vectorvic11): Live source code repositories
