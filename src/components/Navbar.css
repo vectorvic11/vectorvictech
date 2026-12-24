@@ -87,3 +87,33 @@
     padding: 0 1.5rem;
   }
 }
+/* Prevent wrapping & clipping on Navbar brand and CTA button */
+.navbar-brand a,
+.hire-btn {
+  white-space: nowrap;
+}
+
+.hire-btn {
+  width: auto !important;
+  height: auto !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.2;
+}
+
+@media (max-width: 768px) {
+  .navbar-container {
+    padding: 12px 16px;
+    gap: 10px;
+  }
+
+  .navbar-brand a {
+    font-size: 1.05rem;
+  }
+
+  .hire-btn {
+    padding: 8px 14px;
+    font-size: 0.85rem;
+  }
+}

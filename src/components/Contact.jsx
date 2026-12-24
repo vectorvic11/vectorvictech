@@ -38,7 +38,7 @@ export default function Contact() {
             className="card"
           >
             <p className="card-label">EMAIL</p>
-            <h4 className="card-value">{emailAddress}</h4>
+            <h3 className="card-value">{emailAddress}</h3>
           </a>
 
           {/* WhatsApp Card */}
@@ -49,7 +49,7 @@ export default function Contact() {
             className="card"
           >
             <p className="card-label">WHATSAPP</p>
-            <h4 className="card-value">+234 908 134 1624</h4>
+            <h3 className="card-value">+234 908 134 1624</h3>
           </a>
 
           {/* LinkedIn Card */}
@@ -60,7 +60,7 @@ export default function Contact() {
             className="card"
           >
             <p className="card-label">LINKEDIN</p>
-            <h4 className="card-value">/in/{linkedinProfile}</h4>
+            <h3 className="card-value">/in/{linkedinProfile}</h3>
           </a>
 
         </div>
