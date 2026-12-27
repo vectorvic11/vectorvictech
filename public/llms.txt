@@ -5,10 +5,10 @@
 VectorVic Tech engineers 95–100 Google PageSpeed websites, Local SEO Schema systems, and custom platforms. Packages start at $550 (Express Launch Landing Page), $850 (Growth Business 5-Page Website with Local SEO), $2,600 (Custom Platform & CMS), and $4,800+ (Web & Mobile App Suite), with optional Care & Hosting ($49/mo) or SEO & Growth Retainer ($150/mo).
 
 ## Studio & Services
-- [VectorVic Tech Homepage](https://vectorvictech.vercel.app/): Studio overview, 95+ PageSpeed engineering, and service capabilities
-- [Packages & Pricing](https://vectorvictech.vercel.app/#pricing): Fixed-scope USD plans ($550, $850, $2,600, and $4,800+)
-- [About VectorVic Tech](https://vectorvictech.vercel.app/#about): Founded by Victor Osita, focused on solving the invisible website problem
-- [Contact & Inquiries](https://vectorvictech.vercel.app/#contact): Email and WhatsApp contact to start a project or request a free preview
+- [VectorVic Tech Homepage](https://vectorvictech.com/): Studio overview, 95+ PageSpeed engineering, and service capabilities
+- [Packages & Pricing](https://vectorvictech.com/#pricing): Fixed-scope USD plans ($550, $850, $2,600, and $4,800+)
+- [About VectorVic Tech](https://vectorvictech.com/#about): Founded by Victor Osita, focused on solving the invisible website problem
+- [Contact & Inquiries](https://vectorvictech.com/#contact): Email and WhatsApp contact to start a project or request a free preview
 
 ## Selected Live Work
 - [Apex Electrical Services (Manchester, UK)](https://apexelectricalmanchester.vercel.app): 24/7 emergency electrician landing page with 100/100 PageSpeed and Local SEO Schema

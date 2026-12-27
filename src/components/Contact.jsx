@@ -2,7 +2,7 @@ import './Contact.css';
 
 export default function Contact() {
   // Update emailAddress to "hello@vectorvictech.com" once your domain + Zoho are ready
-  const emailAddress = "victoregbe2018@gmail.com";
+  const emailAddress = "victorosita@vectorvictech.com";
   const whatsappNumber = "2349081341624"; // Format: country code + number (no + or spaces)
   const linkedinProfile = "victor-osita-egbe";
 
