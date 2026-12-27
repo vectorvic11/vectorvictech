@@ -28,7 +28,7 @@ export default function Footer() {
             >
               GitHub
             </a>
-            <a href="mailto:victorosita@vectorvictech.com" title="Email">
+            <a href="mailto:victor@vectorvictech.com" title="Email">
               Email
             </a>
           </div>
